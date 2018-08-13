@@ -15,6 +15,8 @@
   - JFrame
   - ect...
 
+![Esquema bloque javax.swing](C:\Users\jorge\Desktop\swing.PNG)
+
 Creando Frames (Marcos).
   A la hora de crear un frame (marco-ventana), se necesita tener en cuenta varias cosas.
 1. Nacen invisibles (por lo que debemos con el método `setVisible(bolean (true | false) )` hacerla visible.
