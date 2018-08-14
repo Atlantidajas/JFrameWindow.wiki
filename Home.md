@@ -20,8 +20,10 @@
 Creando Frames (Marcos).
   A la hora de crear un frame (marco-ventana), se necesita tener en cuenta varias cosas.
 1. Nacen invisibles (por lo que debemos con el método `setVisible(bolean (true | false) )` hacerla visible.
-2. Nacen con un tamaño inútil, es decir (width 0px y height 0px). Por lo que debemos asignar un tamaño con el método `setSize( int heigth, int width )`.
+2. Nacen con un tamaño inútil, es decir (width 0px y height 0px). Por lo que debemos asignar un tamaño con el método `setSize( int heigth, int width )` (En este punto consultar la clase Toolkit del paquete java.awt.
 3. Debemos asignar una orden, para que a la hora de cerrar nuestra ventana sepa que hacer nuestro programa.
+
+
 
 
 
