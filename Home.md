@@ -59,7 +59,7 @@
 > >     * JFormattedTextField
 > >     * JFormattedTextField.AbstractFormatter
 > >     * JFormattedTextField.AbstractFormatterFactory
-> >     * [clase Jframe del paquete javax.swing](https://github.com/Atlantidajas/JFrameWindow/wiki/JFrame)
+> >     * JFrame
 > >     * JInternalFrame
 > >     * JInternalFrame.JDesktopIcon
 > >     * JLabel
