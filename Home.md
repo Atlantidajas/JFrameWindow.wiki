@@ -1,4 +1,4 @@
-# Swing - JFrame Java Interfaces. ( Marcos / Frames ).
+# Swing.
 
  En la antigua versión en Java 1.0, venia un paquete el java.awt (Abstract Window Toolkit). En este se contenían las clases necesarias para la construcción de interfaces. Estas clases delegaban el comportamiento y la creación de la interfaces al sistema operativo huésped (es decir al sistema operativo donde se este ejecutando el programa). Lo que ocurría con las clases, al ejecutarse bajo según que sistema operativo, cada una tenía un comportamiento diferente.
  Al no saber cual iba a ser el comportamiento de nuestra aplicación fuera del sistema operativo en el que la probamos, conllevaba que no se cumpliera el lema en el que se basa Java (Write once, run anywhere) -> Escríbe tú programa una vez, ejecútalo donde quieras. 
