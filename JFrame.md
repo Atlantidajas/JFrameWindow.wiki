@@ -13,17 +13,21 @@
   * JFrame( String title )
 
 ## Métodos principales:
-Algunos de los métodos descritos aquí pueden ser consecuencia de herencia de otras clases.
-  * `setTitle( String títuloVentana )`
-  * `setSize( int anchoMarco, int altoMarco )`
-  * `setResizable( boolean true || false )` //Se puede redimencionar marco
+Algunos de los métodos descritos aquí, pueden ser consecuencia de herencia de otras clases (Aparatado primero).
   * `setDefaultCloseOperation( `
 >                                * `JFrame.EXIT_ON_CLOSE`: Abandona aplicación. || 
 >                                * `JFrame.DISPOSE_ON_CLOSE`: Libera los recursos asociados a la ventana.  ||
 >                                * `JFrame.DO_NOTHING_ON_CLOSE`: No hace nada. ||
 >                                * `JFrame.HIDE_ON_CLOSE`: Cierra la ventana, sin liberar sus recursos.
- `);`
+                              `);`
   * `setIconImage( Image image )`
+  * `setResizable( boolean true || false )` //Se puede redimencionar marco
+  * `setSize( int anchoMarco, int altoMarco )`
+  * `setTitle( String títuloVentana )`
+  
+  
+  
+  
 
 ## A la hora de crear un frame (marco-ventana), se necesita tener en cuenta varias cosas:
   * Nacen invisibles (por lo que debemos con el método `setVisible(bolean (true | false) )` hacerla visible.
