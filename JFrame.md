@@ -1,12 +1,12 @@
 # Clase JFrames (Marcos).
 
 ## Herencia de la JFrame:
-  * java.lang.Object
-  * java.awt.Component
-  * java.awt.Container
-  * java.awt.Window
-  * java.awt.Frame
-  * javax.swing.JFrame
+  * java.lang.[Object](https://github.com/Atlantidajas/JFrameWindow/wiki/Object)
+  * java.awt.[Component](https://github.com/Atlantidajas/JFrameWindow/wiki/Component)
+  * java.awt.[Container](https://github.com/Atlantidajas/JFrameWindow/wiki/Container)
+  * java.awt.[Window](https://github.com/Atlantidajas/JFrameWindow/wiki/Window)
+  * java.awt.[Frame](https://github.com/Atlantidajas/JFrameWindow/wiki/Frame)
+  * javax.swing.[JFrame](https://github.com/Atlantidajas/JFrameWindow/wiki/JFrame)
 
 ## Constructores:
   * JFrame();
