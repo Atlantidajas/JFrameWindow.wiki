@@ -23,7 +23,7 @@ Algunos de los métodos descritos aquí, pueden ser consecuencia de herencia de 
   * `setIconImage( Image image );` //Icono imagen marco
   * `setLocation(int y, int x);` // Respecto al eje de cordenadas pantalla.
   * `setResizable( boolean true || false );` //Se puede redimencionar marco.
-  * `setSize( int anchoMarco, int altoMarco );`
+  * `setSize( int anchoMarco, int altoMarco );` //Tamaño del marco -> Consultar clase Toolkit (Esta permite tomar tamaño de la pantalla donde se ejecuta el marco)
   * `setTitle( String títuloVentana );`
   * `setVisible( boolea true || false );` //Hace visible imprescindible. 
   
