@@ -11,7 +11,7 @@
   Por ejemplo JFrame, que a su vez hereda de la clase Frame, que está contenida en el paquete java.awt que a su vez por la gerarquía de herencia, hereda de otras clases conteniendo cientos de métodos. 
   Un apunte sobre el nombre del paquete javax.swing (este contiene una x (javax), esto significa que es eXtendido y hereda de otro a su vez. En este caso java.awt).
 
- Clases contenidas en este paquete ( javax.swing ):
+ ### Clases contenidas en este paquete ( javax.swing ):
 
   * AbstractAction
   * AbstractButton
