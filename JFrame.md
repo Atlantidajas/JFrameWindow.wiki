@@ -16,7 +16,7 @@
 Algunos de los métodos descritos aquí pueden ser consecuencia de herencia de otras clases.
   * `setTitle( String títuloVentana )`
   * `setSize( int anchoMarco, int altoMarco )`
-  * `setResizable( boolean true )` //Se puede redimencionar marco
+  * `setResizable( boolean true || false )` //Se puede redimencionar marco
   * `setDefaultCloseOperation( `
 >                                * `JFrame.EXIT_ON_CLOSE`: Abandona aplicación. || 
 >                                * `JFrame.DISPOSE_ON_CLOSE`: Libera los recursos asociados a la ventana.  ||
