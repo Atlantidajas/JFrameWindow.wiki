@@ -18,9 +18,9 @@
   * `setResizable(boolean true)` //Se puede redimencionar marco
   * `setDefaultCloseOperation(
                                1. `JFrame.EXIT_ON_CLOSE:` Abandona aplicación. || 
-                               1. `JFrame.DISPOSE_ON_CLOSE`: Libera los recursos asociados a la ventana.  ||
-                               1. `JFrame.DO_NOTHING_ON_CLOSE`: No hace nada. ||
-                               1. `JFrame.HIDE_ON_CLOSE`: Cierra la ventana, sin liberar sus recursos.
+                               2. `JFrame.DISPOSE_ON_CLOSE`: Libera los recursos asociados a la ventana.  ||
+                               3. `JFrame.DO_NOTHING_ON_CLOSE`: No hace nada. ||
+                               4. `JFrame.HIDE_ON_CLOSE`: Cierra la ventana, sin liberar sus recursos.
  );
 
 ## A la hora de crear un frame (marco-ventana), se necesita tener en cuenta varias cosas:
