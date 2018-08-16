@@ -12,7 +12,8 @@
   * JFrame();
   * JFrame( String title )
 
-## Métodos:
+## Métodos principales:
+Algunos de los métodos descritos aquí pueden ser consecuencia de herencia de otras clases.
   * `setTitle(String títuloVentana)`
   * `setSize(int anchoMarco, int altoMarco)`
   * `setResizable(boolean true)` //Se puede redimencionar marco
