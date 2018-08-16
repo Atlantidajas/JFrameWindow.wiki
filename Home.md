@@ -42,6 +42,13 @@ ejemplo de creación de ventana:
     windowShows1.setSize( 400,300 );
     windowShows1.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
+## Componentes de una ventana
+* JLabel (Etiqueta).
+* JButton (Uinput Button).
+* JTextField (Input texto).
+* JRadioButton (Input radio).
+* JCheckBox (input checkbox).
+
 
     
 
