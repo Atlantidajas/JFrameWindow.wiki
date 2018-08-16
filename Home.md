@@ -151,12 +151,14 @@
 
 
 
-> ## Componentes de una ventana
-> * JLabel (Etiqueta).
-> * JButton (Uinput Button).
-> * JTextField (Input texto).
-> * JRadioButton (Input radio).
-> * JCheckBox (input checkbox).
+> ## Componentes para añadir a un JFrame
+>  * JButton (Uinput Button).
+>  * JCheckBox (input checkbox).
+>  * JLabel (Etiqueta).
+>  * JRadioButton (Input radio).
+>  * JTextField (Input texto).
+
+
 
 
     
