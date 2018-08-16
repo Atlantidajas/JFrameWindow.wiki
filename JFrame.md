@@ -28,7 +28,8 @@ Algunos de los métodos descritos aquí, pueden ser consecuencia de herencia de 
   * `setTitle( String títuloVentana );`
   * `setVisible( boolea true || false );` //Hace visible imprescindible. 
   
-  
+## Eje de coordenadas
+
   
   
 
