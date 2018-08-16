@@ -25,7 +25,7 @@ Algunos de los métodos descritos aquí, pueden ser consecuencia de herencia de 
   * `setResizable( boolean true || false );` //Se puede redimencionar marco.
   * `setSize( int anchoMarco, int altoMarco );`
   * `setTitle( String títuloVentana );`
-  * `setVisible( boolea true || false );` //Hace visible Imprescindible. 
+  * `setVisible( boolea true || false );` //Hace visible imprescindible. 
   
   
   
