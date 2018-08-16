@@ -16,15 +16,12 @@
   * `setTitle(String títuloVentana)`
   * `setSize(int anchoMarco, int altoMarco)`
   * `setResizable(boolean true)` //Se puede redimencionar marco
->   * `setDefaultCloseOperation(
->                               - `JFrame.EXIT_ON_CLOSE`: Abandona aplicación.
->                               - `JFrame.DISPOSE_ON_CLOSE`: Libera los recursos asociados a la ventana.
->                               - `JFrame.DO_NOTHING_ON_CLOSE`: No hace nada.
->                               - `JFrame.HIDE_ON_CLOSE`: Cierra la ventana, sin liberar sus recursos.
->                               );`
-
-
-
+  * `setDefaultCloseOperation(
+                              - `JFrame.EXIT_ON_CLOSE`: Abandona aplicación.  
+                              - `JFrame.DISPOSE_ON_CLOSE`: Libera los recursos asociados a la ventana.
+                              - `JFrame.DO_NOTHING_ON_CLOSE`: No hace nada.
+                              - `JFrame.HIDE_ON_CLOSE`: Cierra la ventana, sin liberar sus recursos.
+                             );`
 
 ## A la hora de crear un frame (marco-ventana), se necesita tener en cuenta varias cosas:
   * Nacen invisibles (por lo que debemos con el método `setVisible(bolean (true | false) )` hacerla visible.
@@ -32,11 +29,6 @@
    `setSize( int heigth, int width )` (En este punto consultar la clase Toolkit del paquete java.awt.
   * Debemos asignar una orden, para que a la hora de cerrar nuestra ventana sepa que hacer nuestro programa.
 
-## Acciones de cierre
-  * JFrame.EXIT_ON_CLOSE: Abandona aplicación.
-  * JFrame.DISPOSE_ON_CLOSE: Libera los recursos asociados a la ventana.
-  * JFrame.DO_NOTHING_ON_CLOSE: No hace nada.
-  * JFrame.HIDE_ON_CLOSE: Cierra la ventana, sin liberar sus recursos.
 
 ejemplo de creación de ventana:
     
