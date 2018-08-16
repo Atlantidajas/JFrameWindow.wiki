@@ -10,37 +10,143 @@
   Así mismo el paquete, como nombro con anterioridad, contiene clases necesarias para la creación de interfaces. 
   Por ejemplo JFrame, que a su vez hereda de la clase Frame, que está contenida en el paquete java.awt que a su vez por la gerarquía de herencia, hereda de otras clases conteniendo cientos de métodos. 
   Un apunte sobre el nombre del paquete javax.swing (este contiene una x (javax), esto significa que es eXtendido y hereda de otro a su vez. En este caso java.awt).
-  Un apunte sobre las clases contenidas en este paquete ( javax.swing ), la mayoría empiezan por J:
-  - JButton
-  - JFrame
-  - ect...
+  Clases contenidas en este paquete ( javax.swing ):
+    * AbstractAction
+    * AbstractButton
+    * AbstractCellEditor
+    * AbstractListModel
+    * AbstractSpinnerModel
+    * ActionMap
+    * BorderFactory
+    * Box
+    * Box.Filler
+    * BoxLayout
+    * ButtonGroup
+    * CellRendererPane
+    * ComponentInputMap
+    * DebugGraphics
+    * DefaultBoundedRangeModel
+    * DefaultButtonModel
+    * DefaultCellEditor
+    * DefaultComboBoxModel
+    * DefaultDesktopManager
+    * DefaultFocusManager
+    * DefaultListCellRenderer
+    * DefaultListCellRenderer.UIResource
+    * DefaultListModel
+    * DefaultListSelectionModel
+    * DefaultRowSorter
+    * DefaultRowSorter.ModelWrapper
+    * DefaultSingleSelectionModel
+    * FocusManager
+    * GrayFilter
+    * GroupLayout
+    * ImageIcon
+    * InputMap
+    * InputVerifier
+    * InternalFrameFocusTraversalPolicy
+    * JApplet
+    * JButton
+    * JCheckBox
+    * JCheckBoxMenuItem
+    * JColorChooser
+    * JComboBox
+    * JComponent
+    * JDesktopPane
+    * JDialog
+    * JEditorPane
+    * JFileChooser
+    * JFormattedTextField
+    * JFormattedTextField.AbstractFormatter
+    * JFormattedTextField.AbstractFormatterFactory
+    * JFrame
+    * JInternalFrame
+    * JInternalFrame.JDesktopIcon
+    * JLabel
+    * JLayer
+    * JLayeredPane
+    * JList
+    * JList.DropLocation
+    * JMenu
+    * JMenuBar
+    * JMenuItem
+    * JOptionPane 
+    * JPanel
+    * JPasswordField 
+    * JPopupMenu
+    * JPopupMenu.Separator
+    * JProgressBar
+    * JRadioButton
+    * JRadioButtonMenuItem
+    * JRootPane
+    * JScrollBar
+    * JScrollPane
+    * JSeparator
+    * JSlider
+    * JSpinner
+    * JSpinner.DateEditor
+    * JSpinner.DefaultEditor
+    * JSpinner.ListEditor
+    * JSpinner.NumberEditor
+    * JSplitPane
+    * JTabbedPane
+    * JTable
+    * JTable.DropLocation
+    * JTextArea
+    * JTextField
+    * JTextPane
+    * JToggleButton
+    * JToggleButton.ToggleButtonModel
+    * JToolBar
+    * JToolBar.Separator
+    * JToolTip
+    * JTree
+    * JTree.DropLocation
+    * JTree.DynamicUtilTreeNode
+    * JTree.EmptySelectionModel
+    * JViewport
+    * JWindow
+    * KeyStroke
+    * LayoutFocusTraversalPolicy
+    * LayoutStyle
+    * LookAndFeel
+    * MenuSelectionManager
+    * OverlayLayout
+    * Popup
+    * PopupFactory
+    * ProgressMonitor
+    * ProgressMonitorInputStream
+    * RepaintManager
+    * RowFilter
+    * RowFilter.Entry
+    * RowSorter
+    * RowSorter.SortKey
+    * ScrollPaneLayout
+    * ScrollPaneLayout.UIResource
+    * SizeRequirements
+    * SizeSequence
+    * SortingFocusTraversalPolicy
+    * SpinnerDateModel
+    * SpinnerListModel
+    * SpinnerNumberModel
+    * Spring
+    * SpringLayout
+    * SpringLayout.Constraints
+    * SwingUtilities
+    * SwingWorker
+    * Timer
+    * ToolTipManager
+    * TransferHandler
+    * TransferHandler.DropLocation
+    * TransferHandler.TransferSupport
+    * UIDefaults
+    * UIDefaults.LazyInputMap
+    * UIDefaults.ProxyLazyValue
+    * UIManager
+    * UIManager.LookAndFeelInfo
+    * ViewportLayout
 
-![Esquema bloque javax.swing](C:\Users\jorge\Desktop\swing.PNG)
 
-## Creando Frames (Marcos).
-
-## Constructores:
-  * JFrame();
-  * JFrame( String title )
-
-## A la hora de crear un frame (marco-ventana), se necesita tener en cuenta varias cosas:
-  * Nacen invisibles (por lo que debemos con el método `setVisible(bolean (true | false) )` hacerla visible.
-  * Nacen con un tamaño inútil, es decir (width 0px y height 0px). Por lo que debemos asignar un tamaño con el método 
-   `setSize( int heigth, int width )` (En este punto consultar la clase Toolkit del paquete java.awt.
-  * Debemos asignar una orden, para que a la hora de cerrar nuestra ventana sepa que hacer nuestro programa.
-
-## Acciones de cierre
-  * JFrame.EXIT_ON_CLOSE: Abandona aplicación.
-  * JFrame.DISPOSE_ON_CLOSE: Libera los recursos asociados a la ventana.
-  * JFrame.DO_NOTHING_ON_CLOSE: No hace nada.
-  * JFrame.HIDE_ON_CLOSE: Cierra la ventana, sin liberar sus recursos.
-
-ejemplo de creación de ventana:
-    
-    JFrame windowShows1 = new JFrame('Ventana de prueba');
-    windowShows1 .setVisible( true );
-    windowShows1.setSize( 400,300 );
-    windowShows1.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
 ## Componentes de una ventana
 * JLabel (Etiqueta).
