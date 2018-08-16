@@ -61,7 +61,7 @@
   * JFormattedTextField
   * JFormattedTextField.AbstractFormatter
   * JFormattedTextField.AbstractFormatterFactory
-  * JFrame
+  * [JFrame](https://github.com/Atlantidajas/JFrameWindow/wiki/JFrame)
   * JInternalFrame
   * JInternalFrame.JDesktopIcon
   * JLabel
