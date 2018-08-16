@@ -20,10 +20,11 @@ Algunos de los métodos descritos aquí, pueden ser consecuencia de herencia de 
 >                                * `JFrame.DO_NOTHING_ON_CLOSE`: No hace nada. ||
 >                                * `JFrame.HIDE_ON_CLOSE`: Cierra la ventana, sin liberar sus recursos.
                               `);`
-  * `setIconImage( Image image )`
-  * `setResizable( boolean true || false )` //Se puede redimencionar marco
-  * `setSize( int anchoMarco, int altoMarco )`
-  * `setTitle( String títuloVentana )`
+  * `setIconImage( Image image );` //Icono imagen marco
+  * `setLocation(int y, int x);` // Respecto al eje de cordenadas pantalla.
+  * `setResizable( boolean true || false );` //Se puede redimencionar marco.
+  * `setSize( int anchoMarco, int altoMarco );`
+  * `setTitle( String títuloVentana );`
   
   
   
