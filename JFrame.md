@@ -14,6 +14,7 @@
 
 ## Métodos principales:
 Algunos de los métodos descritos aquí, pueden ser consecuencia de herencia de otras clases (Aparatado primero).
+  * `setBounds(int x, int y, int width, int height);`//Permite dar posición al marco respecto a la pantalla + ancho al mismo marco (Esta función es la suma de setLocation + setSize) pero en una sola.
   * `setDefaultCloseOperation( `
 >                                * `JFrame.EXIT_ON_CLOSE`: Abandona aplicación. || 
 >                                * `JFrame.DISPOSE_ON_CLOSE`: Libera los recursos asociados a la ventana.  ||
