@@ -1,5 +1,13 @@
 # Clase JFrames (Marcos).
 
+Herencia de la JFrame:
+  * java.lang.Object
+  * java.awt.Component
+  * java.awt.Container
+  * java.awt.Window
+  * java.awt.Frame
+  * javax.swing.JFrame
+
 ## Constructores:
   * JFrame();
   * JFrame( String title )
