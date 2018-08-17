@@ -155,7 +155,7 @@
 >  * [JButton](https://github.com/Atlantidajas/JFrameWindow/wiki/JButton) (Input Button).
 >  * [JCheckbox](https://github.com/Atlantidajas/JFrameWindow/wiki/JCheckBox) (Input checkbox).
 >  * [JLabel](https://github.com/Atlantidajas/JFrameWindow/wiki/JLabel) (Etiqueta).
->  * JRadioButton (Input radio).
+>  * [JRadioButton](https://github.com/Atlantidajas/JFrameWindow/wiki/JRadioButton) (Input radio).
 >  * JTextField (Input texto).
 
 
