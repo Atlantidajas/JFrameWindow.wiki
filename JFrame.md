@@ -29,9 +29,8 @@
 >                      * `Frame.ICONIFIED`// ???? ||
 >                      * `Frame.MAXIMIZED_HORIZ` // Maximiza horizontalmente ||
 >                      * `Frame.MAXIMIZED_VERT` // Maximiza verticalmente ||
->                      * `Frame.MAXIMIZED_BOTH ` Maximiza a toda la pantalla // 
+>                      * `Frame.MAXIMIZED_BOTH ` // Maximiza a toda la pantalla.
 >                    `);`
-***
 > Nota importante sobre esta función. Por parámetro se introduce un entero. Pero en este caso ese valor lo saco de la clase Frame.campoDeLaClase. Se tratan de funciones predefinidas de forma estática, estas proporcionan valores enteros según función escogida. 
 
 
