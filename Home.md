@@ -153,7 +153,7 @@
 
 > ## Componentes para añadir a un JFrame
 >  * [JButton](https://github.com/Atlantidajas/JFrameWindow/wiki/JButton) (Uinput Button).
->  * JCheckBox (input checkbox).
+>  * [JCheckbox](https://github.com/Atlantidajas/JFrameWindow/wiki/JCheckBox) (input checkbox).
 >  * JLabel (Etiqueta).
 >  * JRadioButton (Input radio).
 >  * JTextField (Input texto).
