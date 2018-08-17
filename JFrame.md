@@ -15,19 +15,22 @@
 ## Métodos principales:
 Algunos de los métodos descritos aquí, pueden ser consecuencia de herencia de otras clases (Aparatado primero).
   * `setBounds(int x, int y, int width, int height);`//Permite dar posición al marco respecto a la pantalla + ancho al mismo marco (Esta función es la suma de setLocation + setSize) pero en una sola.
-  * `setDefaultCloseOperation( `
->                                * `JFrame.EXIT_ON_CLOSE`: Abandona aplicación. || 
->                                * `JFrame.DISPOSE_ON_CLOSE`: Libera los recursos asociados a la ventana.  ||
->                                * `JFrame.DO_NOTHING_ON_CLOSE`: No hace nada. ||
->                                * `JFrame.HIDE_ON_CLOSE`: Cierra la ventana, sin liberar sus recursos.
-                              `);`
->   * `setExtendState(`
->                      * `NORMAL ` // ||
->                      * `ICONIFIED`// ||
->                      * `MAXIMIZED_HORIZ` // ||
->                      * `MAXIMIZED_VERT` // ||
->                      * `MAXIMIZED_BOTH ` // 
->                    `);`
+>   * `setDefaultCloseOperation( `
+> >                                * `JFrame.EXIT_ON_CLOSE`: Abandona aplicación. || 
+> >                                * `JFrame.DISPOSE_ON_CLOSE`: Libera los recursos asociados a la ventana.  ||
+> >                                * `JFrame.DO_NOTHING_ON_CLOSE`: No hace nada. ||
+> >                                * `JFrame.HIDE_ON_CLOSE`: Cierra la ventana, sin liberar sus recursos.
+>                               `);`
+> >   * `setExtendState(`
+> >                      * `Frame.NORMAL ` // Ventana normal ||
+> >                      * `Frame.ICONIFIED`// ???? ||
+> >                      * `Frame.MAXIMIZED_HORIZ` // Maximiza horizontalmente ||
+> >                      * `Frame.MAXIMIZED_VERT` // Maximiza verticalmente ||
+> >                      * `Frame.MAXIMIZED_BOTH ` Maximiza a toda la pantalla // 
+> >                    `);`
+> > Nota importante sobre esta función. Por parámetro se introduce un entero. Pero en este caso ese valor lo saco de la clase Frame.campoDeLaClase. Se tratan de funciones predefinidas de forma estática, estas proporcionan valores enteros según función escogida. 
+
+
   * `setIconImage( Image image );` //Icono imagen marco
   * `setLocation(int y, int x);` // Respecto al eje de cordenadas pantalla.
   * `setResizable( boolean true || false );` //Se puede redimencionar marco.
