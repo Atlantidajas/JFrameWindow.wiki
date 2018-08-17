@@ -1,0 +1,1 @@
+# Clase JCheckBox. (Componente)
